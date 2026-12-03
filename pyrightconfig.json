@@ -1,0 +1,13 @@
+
+{
+  "include": [
+    "project/Python/starter-project"
+  ],
+  "exclude": [
+    "**/__pycache__",
+    "**/.venv"
+  ],
+  "venvPath": "project/Python/starter-project",
+  "venv": ".venv",
+  "pythonVersion": "3.13"
+}
